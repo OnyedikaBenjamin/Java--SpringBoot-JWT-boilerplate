@@ -15,7 +15,6 @@ import org.springframework.security.authentication.UsernamePasswordAuthenticatio
 import org.springframework.security.core.Authentication;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.web.bind.annotation.*;
-
 import io.bootify.java_spring_boot.dto.SignUpRequest;
 import lombok.RequiredArgsConstructor;
 import java.util.ArrayList;
